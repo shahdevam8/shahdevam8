@@ -1,8 +1,11 @@
 # 👋 Hi there, I'm Shah Devam (Yawning Crocodile)
-**BSc Student | Network & Cloud Security | AI/ML Enthusiast | Tech Explorer**
+**Learner | Network & Cloud Security | AI/ML Enthusiast | Tech Explorer**
 
 I’m passionate about **building secure, intelligent, and scalable systems**. From **designing robust cloud architectures** to creating **AI-powered security tools**, my work revolves around making technology **smarter, safer, and accessible** for everyone stepping into the digital world.  
 
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?color=00FFAA&center=true&vCenter=true&lines=Building+Secure+Systems;Breaking+and+Fixing+Things;Threat+Hunter+Mindset;Always+Learning+🚀" />
+</p>
 ---
 
 ## 🔐 What I Work On
