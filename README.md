@@ -10,22 +10,22 @@ I’m passionate about **building secure, intelligent, and scalable systems**. F
 
 ## 🔐 What I Work On
 
-### 🌩️ Network & Cloud Security
+### Network & Cloud Security
 - Implementing **firewalls, ACLs**, and secure **cloud infrastructures**  
 - Monitoring network activity and detecting **anomalies**  
 - Ensuring **efficient, compliant, and resilient systems**  
 
-### 🧠 AI/ML for Security
+### AI/ML for Security
 - Developing **anomaly detection systems**  
 - Automating **log analysis and reconnaissance tasks**  
 - Leveraging **ML models** to enhance **security intelligence**  
 
-### 🖥️ Web & App Development
+### Web & App Development
 - Creating **dynamic websites** with HTML, CSS & JavaScript  
 - Building **optimized WordPress pages** for performance and SEO  
 - Designing **user-friendly, interactive interfaces**  
 
-### 🧾 Digital Forensics & Compliance
+### Digital Forensics & Compliance
 - Conducting **risk assessments and audits**  
 - Maintaining **documentation and security policies**  
 - Ensuring adherence to **ISO 27001, NIST, and other standards**  
@@ -35,7 +35,7 @@ I’m passionate about **building secure, intelligent, and scalable systems**. F
 ## ⚙️ Tech Stack & Tools
 
 **💻 Programming & Scripting:** Python | C | C++ | JavaScript | Go | Shell Scripting  
-**☁️ Cloud & Networking:** AWS | Cisco Packet Tracer | GNS3 | Ubuntu Server  
+**☁️ Cloud & Networking:** AWS | Cisco Packet Tracer | GNS3 | Ubuntu Server | Windows Server | Linux kernel Management 
 **🔍 Security Tools:** Wireshark | Nmap | Burp Suite | Nessus | Snort  
 **🧠 AI/ML Tools:** Scikit-learn | Pandas | TensorFlow (basics)  
 **🛠️ Others:** Git | Linux | WordPress | SEO | Canva  
